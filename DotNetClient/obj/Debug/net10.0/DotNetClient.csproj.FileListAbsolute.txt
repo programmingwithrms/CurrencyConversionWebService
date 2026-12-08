@@ -1,0 +1,14 @@
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\bin\Debug\net10.0\DotNetClient.exe
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\bin\Debug\net10.0\DotNetClient.deps.json
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\bin\Debug\net10.0\DotNetClient.runtimeconfig.json
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\bin\Debug\net10.0\DotNetClient.dll
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\bin\Debug\net10.0\DotNetClient.pdb
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.GeneratedMSBuildEditorConfig.editorconfig
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.AssemblyInfoInputs.cache
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.AssemblyInfo.cs
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.csproj.CoreCompileInputs.cache
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.dll
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\refint\DotNetClient.dll
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.pdb
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\DotNetClient.genruntimeconfig.cache
+D:\2026_2027\TYCS\CC\CurrencyConversion\DotNetClient\obj\Debug\net10.0\ref\DotNetClient.dll
