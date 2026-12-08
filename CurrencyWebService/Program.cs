@@ -56,4 +56,11 @@ app.MapGet("/api/currency/convert", (
     });
 });
 
-app.Run();
+var port = Environment.GetEnvironmentVariable("PORT");
+
+if (!string.IsNullOrEmpty(port))
+{
+    app.Urls.Add($"http://0.0.0.0:{port}");
+}
+
+app.Run(); app.Run();
